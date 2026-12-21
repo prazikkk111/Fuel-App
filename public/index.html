@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="cs"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0a0a0a"><meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="description" content="Ceny benzínu a nafty na čerpacích stanicích v okolí.">
+<title>Palivo — pumpy v okolí</title>
+<link rel="icon" href="/icon.svg"><link rel="stylesheet" href="/leaflet.css"><link rel="stylesheet" href="/style.css?v=4">
+<script defer src="/leaflet.js"></script><script type="module" src="/app.js?v=5"></script>
+</head><body>
+<header class="top"><div class="wrap top-inner"><a class="brand" href="/" aria-label="Palivo, úvod"><span class="logo" data-icon="fuel"></span>palivo<span class="brand-dot">.</span></a>
+<button type="button" id="locate" class="locate"><span data-icon="target"></span><span>Moje poloha</span></button></div></header>
+<main class="wrap">
+<section class="intro"><div><p class="eyebrow"><span data-icon="pin"></span> <span id="location" tabindex="-1">Praha</span></p><h1>Pumpy v okolí<span>.</span></h1></div>
+<div class="fuel-toggle" role="group" aria-label="Druh paliva"><button aria-pressed="true" data-fuel="regular">Benzín 95</button><button aria-pressed="false" data-fuel="diesel">Nafta</button></div></section>
+<div class="map-card"><div id="map" aria-label="Mapa čerpacích stanic"></div>
+<div class="map-top"><form id="search" role="search"><span data-icon="search"></span><input id="query" type="search" placeholder="Hledat město nebo pumpu" aria-label="Město nebo pumpa" autocomplete="off" maxlength="80"><button type="submit" aria-label="Vyhledat" data-icon="enter"></button></form>
+<div id="place-choices" class="place-choices" aria-label="Nalezené obce" role="group" hidden></div>
+<button type="button" class="map-area" id="map-area" hidden><span data-icon="search"></span> Hledat v této oblasti</button></div>
+<div class="map-key"><i></i> <span id="map-fuel">Benzín 95</span><a id="map-credit" href="https://nakordoni.eu/" hidden>Data by nakordoni.eu</a></div></div>
+<p id="notice" class="notice" role="status" hidden></p>
+<section class="results" aria-labelledby="results-title"><div class="results-top"><div><h2 id="results-title">Nejbližší pumpy</h2><p id="count">Načítám stanice…</p></div>
+<label class="radius"><span data-icon="radius"></span><select id="radius" aria-label="Okruh hledání"><option value="3">3 km</option><option value="5">5 km</option><option value="10" selected>10 km</option><option value="25">25 km</option><option value="50">50 km</option></select><span data-icon="chevron"></span></label></div>
+<p id="local-status" class="local-status" role="status" hidden></p>
+<p id="local-credit" class="local-credit" hidden><a href="https://nakordoni.eu/">Data by nakordoni.eu</a> · Zpožděný zdroj</p>
+<p id="coverage" class="coverage" role="status" hidden></p>
+<ul id="stations" class="stations"></ul><button id="more" type="button" class="more" hidden>Zobrazit další pumpy</button></section>
+<footer><span>Ceny jsou v Kč za litr. Vzdálenost je vzdušnou čarou.</span><a href="https://www.openstreetmap.org/copyright">Data o stanicích © OpenStreetMap</a></footer>
+</main>
+</body></html>

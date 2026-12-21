@@ -1,0 +1,46 @@
+[
+  [
+    "w251938824",
+    "mBenzin.cz",
+    "mbenzin",
+    "https://www.mbenzin.cz/Ceny-benzinu-a-nafty/Rychnov-nad-Kneznou/Eurobit-Zbuzany-978/19991",
+    {
+      "regular": [
+        38.9,
+        "2026-11-20"
+      ],
+      "diesel": [
+        43.9,
+        "2026-11-19"
+      ]
+    }
+  ],
+  [
+    "n354652707",
+    "Palivko.cz",
+    "palivko",
+    "https://palivko.cz/mesto/rychnov-nad-kneznou",
+    {
+      "regular": [
+        42.17,
+        "2026-11-18"
+      ],
+      "diesel": [
+        45.4,
+        "2026-11-18"
+      ]
+    }
+  ],
+  [
+    "n4880503533",
+    "Firmy.cz",
+    "firmy",
+    "https://www.firmy.cz/detail/12986097-cerpaci-stanice-vorisek-phb-cz-s-ro-rychnov-nad-kneznou-lokot.html",
+    {
+      "diesel": [
+        44.9,
+        "2026-11-18"
+      ]
+    }
+  ]
+]
